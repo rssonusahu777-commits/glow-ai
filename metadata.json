@@ -1,0 +1,8 @@
+{
+  "name": "GlowAI",
+  "description": "Your Personal AI Beauty Assistant & Skincare Analyst",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
